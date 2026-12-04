@@ -91,7 +91,7 @@ Verdicts: `PRIORITIZE` ≥4.0, `WATCH` 3.2–3.99, `DROP` <3.2, `INSUFFICIENT_EV
 4. **Unknown is a valid output** — "insufficient evidence" beats a plausible number.
 5. **Public sources only** — no PII, no paywall bypass, no private groups.
 6. **Quote ≠ interpretation** — `verbatim` is sacred; `notes` is yours.
-7. **Test channels before scaling** — cold email is not a channel; 10 compliant touches, then kill or scale.
+7. **Test channels before scaling** — never initiate email; 10 compliant inbound touches, then kill or scale.
 
 ## Repository layout
 
