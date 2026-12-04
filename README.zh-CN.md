@@ -49,7 +49,7 @@ cp -r overseas-demand-mining ~/.your-agent/skills/
 
 判定：`PRIORITIZE` ≥4.0，`WATCH` 3.2–3.99，`DROP` <3.2，证据少于 5 张一律 `INSUFFICIENT_EVIDENCE`。
 
-## 六条原则
+## 七条原则
 
 1. **先证据，后结论**：没有链接 + 日期，不下判断。
 2. **只认五种购买信号**：已在付钱、已在招人、已在 DIY、硬期限、公开抱怨。
