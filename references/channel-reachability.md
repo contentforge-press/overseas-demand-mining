@@ -9,7 +9,7 @@
 - There is no shared context, no proof, and no signal that they are buying now.
 - A mass send burns the domain for the few targets that might have replied.
 
-Use cold email only for a named target with a **public trigger** (RFP, job post, redesign, funding), written one-to-one. Never as the main channel.
+Do not initiate email. Use email only to reply after an **inbound signal** (the buyer contacted you, replied in a community, requested a sample, or was introduced). Never as a channel.
 
 ## Channel portfolio
 
@@ -21,7 +21,7 @@ Use cold email only for a named target with a **public trigger** (RFP, job post,
 | 4 | Directories and listings | Passive leads, borrowed trust | 2–8 weeks |
 | 5 | Referrals (freelancers, consultants) | Overflow work, warm handoff | 2–6 weeks |
 | 6 | LinkedIn content + thoughtful comments | Decision-makers are there; slow compounding | 4–8 weeks |
-| 7 | Warm email (only after a signal) | High reply rate, protects domain | immediate |
+| 7 | Email replies only (never initiate) | High reply rate, protects domain | immediate |
 | — | Cold mass email | Deliverability + trust problem | **do not use** |
 
 ## What counts as a touch
@@ -32,7 +32,8 @@ A touch is a compliant action that gives the buyer a chance to see you and respo
 |---|---|---|
 | Thoughtful answer in a community | yes | profile/signature makes you findable |
 | Hard ad in a community | no | removed or banned; negative |
-| One-to-one email with a specific trigger | yes | named person, specific context |
+| Reply to an inbound email | yes | the buyer contacted you first |
+| Proactive one-to-one email | no | project rule: zero active email |
 | 500-email blast | no | spam; damages domain |
 | Approved directory listing | yes (passive) | long-lived |
 | Partner referral | yes | their client sees you |
@@ -138,9 +139,9 @@ Metrics: 10 touches → 2 backups → 1 referral.
 - Connection requests with a specific reason, not a template.
 - DM only after a reply.
 
-### Warm email
+### Email replies only
 
-Only after a signal: community reply, sample download, pricing page visit, "looking for" post, partner intro.
+Only after the buyer contacts you first: community reply, sample request, pricing question, partner intro. Never initiate.
 
 Three lines:
 
