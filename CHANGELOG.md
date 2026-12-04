@@ -3,6 +3,12 @@
 All notable changes to this project are documented here.
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versioning: SemVer.
 
+## [1.1.1] — 2026-12-04
+
+### Changed
+- Zero active email: email replies only, never initiate.
+- Channel test card counts inbound replies, not outbound emails.
+
 ## [1.1.0] — 2026-12-04
 
 ### Added
