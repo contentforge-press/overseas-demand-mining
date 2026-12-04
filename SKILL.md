@@ -4,7 +4,7 @@ description: Turn public overseas demand signals into evidence-backed pain point
 license: MIT
 metadata:
   author: 49-team
-  version: "1.1.0"
+  version: "1.1.1"
   updated: "2026-12-04"
 ---
 
@@ -196,7 +196,7 @@ Every factual sentence gets a source URL and date. If a sentence has no source, 
 
 Cold email is not a channel. Pick **one** channel and run a 7-day test:
 
-- 10 effective touches (community answers, partner messages, directory submissions, warm emails only).
+- 10 effective touches (community answers, directory submissions, email replies only; never initiate email).
 - Track replies, conversations, qualified conversations, and hours.
 - **Kill** at 20 touches / 0 conversations. **Scale** at 10 touches / ≥1 qualified conversation.
 - Produce a channel test card (see `references/channel-reachability.md`).
